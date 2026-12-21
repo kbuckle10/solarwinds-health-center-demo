@@ -1,18 +1,19 @@
-# SolarWinds Health Center — Portfolio Demonstration
+# SolarWinds Health Center — Portfolio Demonstration (v3.7)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
-**All data is synthetic.** The example contains 240 fictional nodes and six fictional polling engines. No production data, credentials, SQL access or PowerShell collector is included.
+**All data is synthetic.** The example contains 240 fictional nodes, six fictional polling engines and 96 fabricated TCP connection streams. It contains no production data, credentials, collector scripts, SQL access or real packet captures. IP addresses are documentation-only examples.
 
 ## Explore
 
-- Polling engine health and synchronization
-- Node availability, stale uptime and impact
+- Independent polling engine heartbeat, completion, uptime freshness and operational health
+- Sync eligibility (SNMP, WMI or Agent with PolledStatus = 1), missing uptime timestamps and explicit percentage denominators
+- Registered versus management IP, DNS resolution, configured addresses and independent TCP probe outcomes
+- Interactive TCP handshake explorer with fictional SYN, SYN-ACK, ACK, FIN, RST and retransmission evidence; filter by poller, address, port, outcome, closure or packet type
 - Response time, CPU, memory and interface sample coverage
-- CMDB readiness and fictional inventory
-- Alerts and selected platform diagnostics
+- CMDB readiness, fictional inventory, alerts and selected platform diagnostics
 - Search, sorting, filtered CSV exports and light/dark themes
 
-Open [index.html](index.html) locally after downloading it, or visit the [GitHub Pages demo](https://kbuckle10.github.io/solarwinds-health-center-demo/) once Pages is enabled. The dashboard is self-contained and has no network dependencies.
+Open [index.html](index.html) locally after downloading it, or visit the [GitHub Pages demo](https://kbuckle10.github.io/solarwinds-health-center-demo/). The dashboard is self-contained and has no network dependencies.
 
-This is a portfolio demo, not a live monitoring system. Some technical sections are intentionally unmodeled. No live SQL queries are performed. Not affiliated with SolarWinds or BMC.
+This is a portfolio demo, not a live monitoring system. The packet sequences and connection results are fabricated; no DNS lookup, capture or TCP connection was performed. Some technical sections are intentionally unmodeled. No live SQL queries are performed. Not affiliated with SolarWinds or BMC.
