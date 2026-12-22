@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.1.0)
+# SolarWinds Health Center — Portfolio Demonstration (v4.1.1)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -22,3 +22,5 @@ This is a portfolio demo, not a live monitoring system. The packet sequences and
 Network Stability Analytics adds interactive market and poller rankings, reboot groupings, event trends, recovery rankings and a drilldown inspector. All example data is fictional.
 
 Phase 2/3 demo includes fictional capacity trajectories, coverage gates, performance anomalies, logical assignments and explicit synthetic relationship/dependency records. No actual device, CMDB or SolarWinds integration is performed.
+
+Native relationship and sensor examples are fabricated; no actual native database metadata, neighbor records or production identifiers are included.
