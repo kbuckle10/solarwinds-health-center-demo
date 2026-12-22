@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v3.7)
+# SolarWinds Health Center — Portfolio Demonstration (v4.0)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -10,6 +10,7 @@ An independent, interactive demonstration of an enterprise network monitoring he
 - Sync eligibility (SNMP, WMI or Agent with PolledStatus = 1), missing uptime timestamps and explicit percentage denominators
 - Registered versus management IP, DNS resolution, configured addresses and independent TCP probe outcomes
 - Interactive TCP handshake explorer with fictional SYN, SYN-ACK, ACK, FIN, RST and retransmission evidence; filter by poller, address, port, outcome, closure or packet type
+- Network Intelligence: synthetic interface instability, parent-outage correlation, utilization/error/discard rankings, device resource rankings and hourly telemetry explorer
 - Response time, CPU, memory and interface sample coverage
 - CMDB readiness, fictional inventory, alerts and selected platform diagnostics
 - Search, sorting, filtered CSV exports and light/dark themes
