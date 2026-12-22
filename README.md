@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.2.2)
+# SolarWinds Health Center — Portfolio Demonstration (v4.2.3)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -28,3 +28,5 @@ Native relationship and sensor examples are fabricated; no actual native databas
 The trend, diagnostic and recommended action views use fictional evidence only.
 
 Status-aware packet loss, grouped investigations, data quality and fixed-cohort capacity snapshots are demonstrated using fabricated examples. The local range filters reflect available synthetic history only.
+
+Chart labels, interpretation and four selectable market event heatmaps use synthetic data only.
