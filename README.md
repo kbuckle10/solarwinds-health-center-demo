@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.0.1)
+# SolarWinds Health Center — Portfolio Demonstration (v4.0.2)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -18,3 +18,5 @@ An independent, interactive demonstration of an enterprise network monitoring he
 Open [index.html](index.html) locally after downloading it, or visit the [GitHub Pages demo](https://kbuckle10.github.io/solarwinds-health-center-demo/). The dashboard is self-contained and has no network dependencies.
 
 This is a portfolio demo, not a live monitoring system. The packet sequences and connection results are fabricated; no DNS lookup, capture or TCP connection was performed. Some technical sections are intentionally unmodeled. No live SQL queries are performed. Not affiliated with SolarWinds or BMC.
+
+Network Stability Analytics adds interactive market and poller rankings, reboot groupings, event trends, recovery rankings and a drilldown inspector. All example data is fictional.
