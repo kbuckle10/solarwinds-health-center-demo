@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.2.9)
+# SolarWinds Health Center — Portfolio Demonstration (v4.3.0)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -52,3 +52,7 @@ The selectable stale-node table includes SNMP version and Community, also in its
 ### v4.2.9 — Native SWQL widget rules
 
 Native dashboard reconciliation is separate from independent PolledStatus diagnostics. The supplied method/detail widgets exclude ICMP and statuses 0,2,9,12 and require engine and custom-property joins; strictly older than 30 minutes. Total uses the same joins/status filter without age. Percentage uses all non-ICMP nodes without joins and counts status-filtered stale nodes. Per-poller numerator uses the status/age/method filter without the custom-property join; denominator is all assigned nodes. Graph gaps use MAX(DateTime) over retained ResponseTime history for status-filtered nodes with history. SQL translations use ServerName rather than SWQL DisplayName and the discovered dbo.ResponseTime view; validate against live SWQL, query failures remain not assessed. Native rule is fixed regardless of -SyncHours or -GraphHours. Community remains opt-in unmasked; the dashboard SNMP version is the vendor community-presence heuristic alongside recorded SNMPVersion. Older caches lack native evidence.
+
+### v4.3.0 — Synchronization at a glance
+
+The Overview and Nodes Not Synchronizing views start with native 30-minute synchronization KPI cards, a percentage-population bar, a method distribution donut with clickable legend, a top-eight poller ranking by stale count (bar = stale / assigned), and a graph-gap/heartbeat evidence table. The percentage denominator includes all non-ICMP nodes; the status-filtered Total is a separate widget population and the complement is not labeled healthy. Missing collections remain not assessed and valid empty results show zero. All visuals support the original evidence drilldowns; no new database queries are required.
