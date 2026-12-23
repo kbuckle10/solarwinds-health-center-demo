@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.2.4)
+# SolarWinds Health Center — Portfolio Demonstration (v4.2.5)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -32,3 +32,7 @@ Status-aware packet loss, grouped investigations, data quality and fixed-cohort 
 Chart labels, interpretation and four selectable market event heatmaps use synthetic data only.
 
 - Poller Outage Impact Analytics: synthetic stale heartbeat, graph interruption, selectable uptime-age comparison, potential monitoring scope, transport evidence and investigation guidance.
+
+### v4.2.5 — Event collection coverage and poller recommendations
+
+In the private collector, when the event cap is exceeded, live collection attempts up to two shorter windows (from 72, 24, 6 hours, strictly below the request). The report labels requested and collected windows, retry counts, and retention uncertainty. If retries fail or still exceed the cap, cycle analytics remain withheld. Set -NetworkEventLimit 20000 to expand the bounded cap; historical telemetry is unaffected. Prescriptive Analytics now prioritizes independent engine outage, graph-gap, management TCP and DNS investigations and collection failures. Engine IDs are grouped separately from node IDs.
