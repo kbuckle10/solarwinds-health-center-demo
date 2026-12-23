@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.2.3)
+# SolarWinds Health Center — Portfolio Demonstration (v4.2.4)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -30,3 +30,5 @@ The trend, diagnostic and recommended action views use fictional evidence only.
 Status-aware packet loss, grouped investigations, data quality and fixed-cohort capacity snapshots are demonstrated using fabricated examples. The local range filters reflect available synthetic history only.
 
 Chart labels, interpretation and four selectable market event heatmaps use synthetic data only.
+
+- Poller Outage Impact Analytics: synthetic stale heartbeat, graph interruption, selectable uptime-age comparison, potential monitoring scope, transport evidence and investigation guidance.
