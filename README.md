@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.2.7)
+# SolarWinds Health Center — Portfolio Demonstration (v4.2.8)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -44,3 +44,7 @@ Descriptive Analytics → Nodes not synchronizing — analytics groups the origi
 ### v4.2.7 — Synchronization community details
 
 The selectable stale-node table includes SNMP version and Community, also in its filtered CSV. The collector includes community values only for sync-eligible SNMP inventory rows aged at least 1 hour (the shortest supported threshold), preserving the existing default masking and explicit -ShowCommunity policy. Older inventory caches cannot recover uncollected communities; rerun a live collection. Unmasked HTML, Excel, CSV and collection artifacts must remain private. The public demo uses fabricated strings only.
+
+### v4.2.8 — Dashboard synchronization reconciliation
+
+15 minutes is the dashboard-comparison default; set local settings SyncHours=0.25 and GraphHours=1 explicitly when upgrading older configurations. Configured SQL-derived detail, rollups and exports then share that cutoff. The primary comparison shows stale SNMP/WMI/Agent nodes with PolledStatus=1 over all SNMP/WMI/Agent nodes (irrespective of eligibility); the additional eligible and assigned percentages remain separately labeled. This is an empirically matched approximation until native widget definitions are provided. Graph freshness defaults to one hour; heartbeat and graph observation timestamps are snapshot evidence, not live state. Historical threshold choices remain available. The demo is fictional and may retain an 8-hour configured baseline to illustrate comparison.
