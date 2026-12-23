@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.2.8)
+# SolarWinds Health Center — Portfolio Demonstration (v4.2.9)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -48,3 +48,7 @@ The selectable stale-node table includes SNMP version and Community, also in its
 ### v4.2.8 — Dashboard synchronization reconciliation
 
 15 minutes is the dashboard-comparison default; set local settings SyncHours=0.25 and GraphHours=1 explicitly when upgrading older configurations. Configured SQL-derived detail, rollups and exports then share that cutoff. The primary comparison shows stale SNMP/WMI/Agent nodes with PolledStatus=1 over all SNMP/WMI/Agent nodes (irrespective of eligibility); the additional eligible and assigned percentages remain separately labeled. This is an empirically matched approximation until native widget definitions are provided. Graph freshness defaults to one hour; heartbeat and graph observation timestamps are snapshot evidence, not live state. Historical threshold choices remain available. The demo is fictional and may retain an 8-hour configured baseline to illustrate comparison.
+
+### v4.2.9 — Native SWQL widget rules
+
+Native dashboard reconciliation is separate from independent PolledStatus diagnostics. The supplied method/detail widgets exclude ICMP and statuses 0,2,9,12 and require engine and custom-property joins; strictly older than 30 minutes. Total uses the same joins/status filter without age. Percentage uses all non-ICMP nodes without joins and counts status-filtered stale nodes. Per-poller numerator uses the status/age/method filter without the custom-property join; denominator is all assigned nodes. Graph gaps use MAX(DateTime) over retained ResponseTime history for status-filtered nodes with history. SQL translations use ServerName rather than SWQL DisplayName and the discovered dbo.ResponseTime view; validate against live SWQL, query failures remain not assessed. Native rule is fixed regardless of -SyncHours or -GraphHours. Community remains opt-in unmasked; the dashboard SNMP version is the vendor community-presence heuristic alongside recorded SNMPVersion. Older caches lack native evidence.
