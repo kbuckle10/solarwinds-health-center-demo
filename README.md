@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.2.6)
+# SolarWinds Health Center — Portfolio Demonstration (v4.2.7)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -40,3 +40,7 @@ In the private collector, when the event cap is exceeded, live collection attemp
 ### v4.2.6 — Synchronization Analytics
 
 Descriptive Analytics → Nodes not synchronizing — analytics groups the original synchronization evidence with an inventory-derived selectable 1/2/4/8/24-hour comparison (default 1h; configured threshold retained). Native dashboard SWQL is not verified. Filter by method and engine, compare assigned and eligible denominators, and export stale details. Missing and future-dated timestamps are distinct observations; future values do not establish freshness. Graph coverage remains separate. Raw heartbeat statuses including Suspected Down are red. The private collector additionally retries shorter event windows after a timeout, subject to the existing bounded retry policy.
+
+### v4.2.7 — Synchronization community details
+
+The selectable stale-node table includes SNMP version and Community, also in its filtered CSV. The collector includes community values only for sync-eligible SNMP inventory rows aged at least 1 hour (the shortest supported threshold), preserving the existing default masking and explicit -ShowCommunity policy. Older inventory caches cannot recover uncollected communities; rerun a live collection. Unmasked HTML, Excel, CSV and collection artifacts must remain private. The public demo uses fabricated strings only.
