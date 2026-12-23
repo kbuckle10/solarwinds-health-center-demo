@@ -1,4 +1,4 @@
-# SolarWinds Health Center — Portfolio Demonstration (v4.2.5)
+# SolarWinds Health Center — Portfolio Demonstration (v4.2.6)
 
 An independent, interactive demonstration of an enterprise network monitoring health assessment dashboard.
 
@@ -36,3 +36,7 @@ Chart labels, interpretation and four selectable market event heatmaps use synth
 ### v4.2.5 — Event collection coverage and poller recommendations
 
 In the private collector, when the event cap is exceeded, live collection attempts up to two shorter windows (from 72, 24, 6 hours, strictly below the request). The report labels requested and collected windows, retry counts, and retention uncertainty. If retries fail or still exceed the cap, cycle analytics remain withheld. Set -NetworkEventLimit 20000 to expand the bounded cap; historical telemetry is unaffected. Prescriptive Analytics now prioritizes independent engine outage, graph-gap, management TCP and DNS investigations and collection failures. Engine IDs are grouped separately from node IDs.
+
+### v4.2.6 — Synchronization Analytics
+
+Descriptive Analytics → Nodes not synchronizing — analytics groups the original synchronization evidence with an inventory-derived selectable 1/2/4/8/24-hour comparison (default 1h; configured threshold retained). Native dashboard SWQL is not verified. Filter by method and engine, compare assigned and eligible denominators, and export stale details. Missing and future-dated timestamps are distinct observations; future values do not establish freshness. Graph coverage remains separate. Raw heartbeat statuses including Suspected Down are red. The private collector additionally retries shorter event windows after a timeout, subject to the existing bounded retry policy.
